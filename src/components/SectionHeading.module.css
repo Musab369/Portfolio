@@ -1,0 +1,30 @@
+.wrap {
+  max-width: 48rem;
+  margin-bottom: var(--space-5);
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: var(--space-2);
+  font-family: var(--font-head);
+  font-size: var(--step--1);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--silver);
+}
+
+.index {
+  color: var(--lime);
+}
+
+.title {
+  font-size: var(--step-3);
+}
+
+.intro {
+  margin-top: var(--space-3);
+  color: var(--text-dim);
+  max-width: 38rem;
+}

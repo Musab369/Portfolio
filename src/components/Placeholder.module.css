@@ -1,0 +1,32 @@
+.ph {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: var(--space-3);
+  border: 1px dashed var(--lime);
+  border-radius: var(--radius);
+  background: var(--lime-dim);
+  color: var(--text);
+  font-size: var(--step--1);
+}
+
+.inline {
+  display: inline-flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+}
+
+.tag {
+  font-family: var(--font-head);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--lime);
+}

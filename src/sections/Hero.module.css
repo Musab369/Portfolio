@@ -1,0 +1,152 @@
+.hero {
+  position: relative;
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  padding-block: calc(var(--header-h) + var(--space-4)) var(--space-5);
+  overflow: hidden;
+}
+
+/* soft lime glow behind the orb */
+.hero::before {
+  content: "";
+  position: absolute;
+  right: -10%;
+  top: 10%;
+  width: 60vw;
+  height: 60vw;
+  max-width: 60rem;
+  max-height: 60rem;
+  background: radial-gradient(closest-side, rgba(198, 255, 61, 0.1), transparent);
+  pointer-events: none;
+}
+
+.grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.eyebrow {
+  margin-bottom: var(--space-3);
+  font-family: var(--font-head);
+  font-size: var(--step--1);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--silver);
+}
+
+.title {
+  font-size: var(--step-4);
+  line-height: 0.98;
+  letter-spacing: -0.045em;
+  font-weight: 600;
+}
+
+.wordMask {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+  padding-bottom: 0.08em;
+}
+
+.word {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(110%);
+  animation: rise 0.9s var(--ease) both;
+}
+
+.lit {
+  color: var(--lime);
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(110%);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.intro {
+  margin-top: var(--space-4);
+  max-width: 34rem;
+  color: var(--text-dim);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+}
+
+.stage {
+  position: relative;
+  transform: translateY(var(--parallax, 0px));
+  will-change: transform;
+}
+
+.orb {
+  width: 100%;
+  aspect-ratio: 1;
+  max-height: 70vh;
+  margin-inline: auto;
+  touch-action: pan-y;
+}
+
+.hint {
+  margin-top: var(--space-1);
+  text-align: center;
+  font-size: var(--step--1);
+  letter-spacing: 0.08em;
+  color: var(--text-dim);
+}
+
+.hintTouch {
+  display: none;
+}
+
+@media (hover: none) {
+  .hintMouse {
+    display: none;
+  }
+
+  .hintTouch {
+    display: inline;
+  }
+}
+
+@media (max-width: 52rem) {
+  .hero {
+    align-items: flex-start;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-3);
+  }
+
+  /* orb first on small screens, kept compact so the headline stays in view */
+  .stage {
+    order: -1;
+    transform: none;
+  }
+
+  .orb {
+    max-width: 17rem;
+    max-height: 17rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stage {
+    transform: none;
+  }
+}

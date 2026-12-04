@@ -1,0 +1,60 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-height: 15rem;
+  padding: var(--space-3);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg-raised);
+  transition:
+    border-color 0.4s,
+    background 0.4s,
+    opacity var(--dur) var(--ease) var(--delay),
+    transform var(--dur) var(--ease) var(--delay);
+}
+
+.card:hover {
+  border-color: var(--lime);
+  background: linear-gradient(180deg, var(--lime-dim), var(--bg-raised) 70%);
+}
+
+.num {
+  font-family: var(--font-head);
+  font-size: var(--step--1);
+  color: var(--lime);
+}
+
+.card h3 {
+  margin-top: auto;
+  font-size: var(--step-2);
+  line-height: 1.1;
+}
+
+.card p {
+  color: var(--text-dim);
+}
+
+.cta {
+  margin-top: var(--space-4);
+}
+
+@media (max-width: 60rem) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    min-height: 0;
+  }
+
+  .card h3 {
+    margin-top: var(--space-2);
+  }
+}

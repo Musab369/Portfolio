@@ -1,0 +1,119 @@
+.triggerRow {
+  display: flex;
+  justify-content: flex-start;
+  margin: var(--space-3) 0 var(--space-4);
+}
+
+.explore {
+  padding: 0.75rem 1.15rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--bg-raised);
+  color: var(--text);
+  font: 600 var(--step--1) var(--font-head);
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s, transform 0.2s;
+}
+
+.explore:hover {
+  border-color: var(--lime);
+  color: var(--lime);
+  transform: translateY(-2px);
+}
+
+.thumb {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg-raised);
+  overflow: hidden;
+  cursor: zoom-in;
+  transition:
+    border-color 0.3s,
+    transform 0.5s var(--ease);
+}
+
+.thumb img {
+  width: 100%;
+  height: auto;
+  transition: transform 0.8s var(--ease);
+}
+
+.thumb:hover {
+  border-color: var(--lime);
+}
+
+.thumb:hover img {
+  transform: scale(1.03);
+}
+
+.dialog {
+  width: min(92vw, 80rem);
+  max-height: 92vh;
+  padding: var(--space-4);
+  overflow: auto;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  background: var(--bg-sunken);
+  color: var(--text);
+}
+
+.title {
+  margin: 0 5rem var(--space-3) 0;
+  font-family: var(--font-head);
+  font-size: var(--step-2);
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+
+.imageCard {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg-raised);
+}
+
+.imageCard img {
+  width: 100%;
+  height: auto;
+}
+
+.imageCard p {
+  padding: 0.75rem;
+  color: var(--text-dim);
+  font-size: var(--step--1);
+}
+
+.dialog::backdrop {
+  background: rgba(8, 9, 10, 0.88);
+}
+
+.close {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  padding: 0.4rem 0.9rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: rgba(18, 19, 20, 0.85);
+  font-family: var(--font-head);
+  font-size: var(--step--1);
+  cursor: pointer;
+}
+
+.close:hover {
+  border-color: var(--lime);
+  color: var(--lime);
+}
+
+@media (max-width: 40rem) {
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+}

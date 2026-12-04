@@ -1,0 +1,42 @@
+:root {
+  /* Colour */
+  --bg: #121314;
+  --bg-raised: #191b1c;
+  --bg-sunken: #0d0e0f;
+  --line: rgba(241, 239, 233, 0.12);
+  --line-strong: rgba(241, 239, 233, 0.24);
+  --text: #f1efe9;
+  --text-dim: #a9aca9;
+  --silver: #b9bec4;
+  --lime: #c6ff3d;
+  --lime-dim: rgba(198, 255, 61, 0.14);
+  --on-lime: #11140a;
+
+  /* Type */
+  --font-head: "Sora", system-ui, sans-serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --step--1: clamp(0.8rem, 0.78rem + 0.1vw, 0.875rem);
+  --step-0: clamp(1rem, 0.97rem + 0.15vw, 1.125rem);
+  --step-1: clamp(1.2rem, 1.1rem + 0.5vw, 1.5rem);
+  --step-2: clamp(1.6rem, 1.3rem + 1.4vw, 2.4rem);
+  --step-3: clamp(2.2rem, 1.6rem + 3vw, 4rem);
+  --step-4: clamp(2.8rem, 1.7rem + 5.6vw, 6.4rem);
+
+  /* Space */
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2.5rem;
+  --space-5: 4rem;
+  --space-6: clamp(5rem, 4rem + 6vw, 10rem);
+
+  /* Layout */
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --max: 76rem;
+  --radius: 1rem;
+  --header-h: 4.5rem;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur: 700ms;
+}

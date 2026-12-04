@@ -1,0 +1,115 @@
+.mail {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  margin-bottom: var(--space-5);
+}
+
+.email {
+  font-family: var(--font-head);
+  font-size: clamp(1.4rem, 1rem + 3.4vw, 3.4rem);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  overflow-wrap: anywhere;
+  text-decoration: none;
+  background: linear-gradient(var(--lime), var(--lime)) 0 100% / 0% 2px no-repeat;
+  transition:
+    background-size 0.6s var(--ease),
+    color 0.3s;
+}
+
+.email:hover,
+.email:focus-visible {
+  color: var(--lime);
+  background-size: 100% 2px;
+}
+
+.copy {
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: transparent;
+  font-family: var(--font-head);
+  font-size: var(--step--1);
+  cursor: pointer;
+  transition:
+    border-color 0.3s,
+    color 0.3s;
+}
+
+.copy:hover {
+  border-color: var(--lime);
+  color: var(--lime);
+}
+
+.status {
+  min-width: 12rem;
+  font-size: var(--step--1);
+  color: var(--lime);
+}
+
+@media (max-width: 40rem) {
+  .email {
+    max-width: 100%;
+    font-size: clamp(0.78rem, 4.2vw, 1.15rem);
+    letter-spacing: -0.035em;
+    white-space: nowrap;
+    overflow-wrap: normal;
+  }
+}
+
+.profiles {
+  border-top: 1px solid var(--line-strong);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding-block: var(--space-3);
+  border-bottom: 1px solid var(--line-strong);
+  text-decoration: none;
+}
+
+.name {
+  font-family: var(--font-head);
+  font-size: var(--step-2);
+  letter-spacing: -0.03em;
+}
+
+.arrow {
+  font-size: var(--step-2);
+  color: var(--silver);
+  transition:
+    transform 0.5s var(--ease),
+    color 0.3s;
+}
+
+.link {
+  transition:
+    padding 0.5s var(--ease),
+    color 0.3s;
+}
+
+.link:hover {
+  padding-inline: var(--space-2);
+  color: var(--lime);
+}
+
+.link:hover .arrow {
+  color: var(--lime);
+  transform: translate(4px, -4px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .link:hover {
+    padding-inline: 0;
+  }
+
+  .link:hover .arrow {
+    transform: none;
+  }
+}

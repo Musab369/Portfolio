@@ -1,0 +1,48 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: var(--space-3);
+}
+
+.group {
+  padding: var(--space-3);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg-raised);
+  transition:
+    border-color 0.4s,
+    transform 0.5s var(--ease);
+}
+
+.group:hover {
+  border-color: var(--lime);
+  transform: translateY(-3px);
+}
+
+.group h3 {
+  margin-bottom: var(--space-2);
+  font-size: var(--step-0);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--silver);
+}
+
+.group ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.group li {
+  padding: 0.3rem 0.8rem;
+  border-radius: 999px;
+  background: var(--lime-dim);
+  font-size: var(--step--1);
+  color: var(--text);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .group:hover {
+    transform: none;
+  }
+}
