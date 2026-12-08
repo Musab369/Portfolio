@@ -35,7 +35,7 @@ export const hero = {
 // Contact links: replace every placeholder with your real URL.
 export const links = {
   github: "https://github.com/Musab369",
-  linkedin: "linkedin.com/in/mussab-abdullah-0a2b33396",
+  linkedin: "https://www.linkedin.com/in/mussab-abdullah-0a2b33396",
   instagram: "https://www.instagram.com/build_with_musab/",
   whatsapp: "https://wa.me/918581948934?text=Hey%2C%20can%20i%20collaborate%20with%20you%21",
   email: "mussababdullah68@gmail.com", // confirm this is the address you want public
