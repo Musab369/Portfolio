@@ -29,7 +29,8 @@ Just like Peter Parker, I'm constantly learning, experimenting, and trying to ma
 - 🌐 Portfolio: [musab.vercel.app] (https://buildwithmusab.site/)
 
 
-
-<p align="center"><img src="[https://media.giphy.com/media/1qErVv5GVUac8uqBJU/giphy.gif](https://media.giphy.com/media/1qErVv5GVUac8uqBJU/giphy.gif)" width="250"/></p>
+<p align="center">
+  <img src="https://media.giphy.com/media/1qErVv5GVUac8uqBJU/giphy.gif" width="250" alt="Spider-Man swinging"/>
+</p>
 
 <h3 align="center">🕸️ Your friendly neighborhood developer.</h3><p align="center"><i>Stay curious. Keep building. Never stop swinging.</i></p>
