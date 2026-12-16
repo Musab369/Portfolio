@@ -28,7 +28,7 @@ Just like Peter Parker, I'm constantly learning, experimenting, and trying to ma
 - 📸 Instagram: [@build_with_musab](https://instagram.com/build_with_musab)
 - 🌐 Portfolio: [musab.vercel.app](https://buildwithmusab.site/)
 
----
+
 
 \<p align="center">   \<img src="[https://media.giphy.com/media/1qErVv5GVUac8uqBJU/giphy.gif](https://media.giphy.com/media/1qErVv5GVUac8uqBJU/giphy.gif)" width="250"/> \</p>
 
